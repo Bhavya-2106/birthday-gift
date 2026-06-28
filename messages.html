@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>A Special Letter 💌</title>
+   <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+   <link rel="stylesheet" type="text/css" href="css/style.css">
+   
+   <style>
+      body {
+         margin: 0;
+         padding: 0;
+         background-color: #fefefd;
+         min-height: 100vh;
+         font-family: sans-serif;
+      }
+
+      /* 📱 Split Layout Container */
+      .split-container {
+         display: flex;
+         min-height: 100vh;
+         width: 100%;
+      }
+
+      /* ✉️ Left Column: The Letter Sheet */
+      .letter-side {
+         width: 50%;
+         padding: 60px 40px;
+         display: flex;
+         flex-direction: column;
+         justify-content: center;
+         background-color: #fefefd;
+         overflow-y: auto;
+      }
+
+      /* 📸 Right Column: The Fixed Slideshow Box */
+      .slideshow-side {
+         width: 50%;
+         position: sticky;
+         top: 0;
+         height: 100vh;
+         background-color: white; /* Dark background so images pop */
+         background-size: contain;
+         background-position: center;
+         background-repeat: no-repeat;
+         animation: imageSlider 18s infinite ease-in-out;
+      }
+
+      /* 🔄 Smooth crossfade slideshow logic */
+      @keyframes imageSlider {
+         /* ⚠️ NOTE: Double check your exact image extension (.jpg or .png) */
+         0%, 28% { background-image: url('images/bg1.jpg'); opacity: 1; }
+         33% { opacity: 0; }
+         34% { background-image: url('images/bg2.png'); opacity: 0; }
+         39%, 62% { background-image: url('images/bg2.png'); opacity: 1; }
+         67% { opacity: 0; }
+         68% { background-image: url('images/bg3.png'); opacity: 0; }
+         73%, 95% { background-image: url('images/bg3.png'); opacity: 1; }
+         100% { opacity: 0; }
+      }
+
+      /* 📱 Responsive Mobile View Wrap */
+      @media (max-width: 991px) {
+         .split-container {
+            flex-direction: column;
+         }
+         .letter-side {
+            width: 100%;
+            padding: 40px 20px;
+         }
+         .slideshow-side {
+            width: 100%;
+            height: 60vh; /* Shows nicely under or over text on mobile */
+            position: relative;
+         }
+      }
+   </style>
+</head>
+<body>
+
+   <div class="split-container">
+      
+      <div class="letter-side">
+         
+         <h1 style="font-size: 36px; color: #292929; font-weight: bold; margin-bottom: 5px;">
+            A Letter For You 💌
+         </h1>
+         <p style="color: #777; font-size: 15px; margin-bottom: 35px;">
+            Some words straight from the heart.
+         </p>
+
+         <div style="font-size: 16px; color: #353534; line-height: 1.8;">
+            
+            <p style="font-weight: bold; font-size: 18px; margin-bottom: 20px; color: #292929;">
+               Dearest Sunitha❤️✨,
+            </p>
+            
+            <p style="margin-bottom: 15px;">
+               Happy Birthday! 🎂✨ First off, I just want to tell you how incredibly lucky I am to have you. You are the most caring, kind, and genuinely funny person I know, and you bring so much light and laughter into our lives every single day.
+            </p>
+
+            <p style="margin-bottom: 15px;">
+               I want to tell you something really important today: please don't worry about anything. No matter what life throws at you, never forget that we all are right here for you, standing by your side through absolutely everything. You always take care of everyone else, but remember that you can lean on us too.
+            </p>
+
+            <p style="margin-bottom: 15px;">
+               Please treat us like your friends, and treat me like your best friend. You can share anything you ever want to share with me—no secrets, no filters, and zero judgment. Never sit there thinking, <em>"I won't understand"</em> or think that your thoughts are too messy to say out loud. Even if it's something completely brand new to me and even though I might not fully understand it right away, I promise you with all my heart that I will try my absolute best to understand it for you.
+            </p>
+
+            <p style="margin-bottom: 15px;">
+               So please, don't keep everything bottled up inside with you. If you are stressed, happy, confused, or just want to vent, share it with me. I am always here to listen, to laugh with you, or just to hold your hand.
+            </p>
+
+            <p style="margin-bottom: 30px;">
+               Now, leave all your worries behind today! Go out there, let loose, and enjoy your special day to the absolute fullest with your friends. You deserve the world and more.
+            </p>
+            
+            <p style="font-weight: bold; font-size: 18px; color: #292929; margin-bottom: 40px;">
+               With all my love forever, ❤️
+            </p>
+            
+         </div>
+
+         <div style="margin-top: auto; padding-top: 20px;">
+            <a href="index.html" style="color: #252f2d; font-weight: bold; text-decoration: underline; font-size: 15px;">← Back to Homepage</a>
+         </div>
+
+      </div>
+
+      <div class="slideshow-side"></div>
+
+   </div>
+
+</body>
+</html>
